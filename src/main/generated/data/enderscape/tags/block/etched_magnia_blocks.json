@@ -1,6 +1,12 @@
 {
   "values": [
     "enderscape:etched_alluring_magnia",
-    "enderscape:etched_repulsive_magnia"
+    "enderscape:etched_repulsive_magnia",
+    "enderscape:etched_alluring_magnia_stairs",
+    "enderscape:etched_alluring_magnia_slab",
+    "enderscape:etched_alluring_magnia_wall",
+    "enderscape:etched_repulsive_magnia_stairs",
+    "enderscape:etched_repulsive_magnia_slab",
+    "enderscape:etched_repulsive_magnia_wall"
   ]
 }

@@ -100,6 +100,11 @@ public class EnderscapeCreativeModeTab {
         output.accept(END_STONE_BRICK_STAIRS);
         output.accept(END_STONE_BRICK_SLAB);
         output.accept(END_STONE_BRICK_WALL);
+        output.accept(CRACKED_END_STONE_BRICKS.get());
+        output.accept(OVERGROWN_END_STONE_BRICKS.get());
+        output.accept(OVERGROWN_END_STONE_BRICK_STAIRS.get());
+        output.accept(OVERGROWN_END_STONE_BRICK_SLAB.get());
+        output.accept(OVERGROWN_END_STONE_BRICK_WALL.get());
         output.accept(CHISELED_END_STONE.get());
 
         output.accept(VERADITE.get());
@@ -132,6 +137,11 @@ public class EnderscapeCreativeModeTab {
         output.accept(MIRESTONE_BRICK_STAIRS.get());
         output.accept(MIRESTONE_BRICK_SLAB.get());
         output.accept(MIRESTONE_BRICK_WALL.get());
+        output.accept(CRACKED_MIRESTONE_BRICKS.get());
+        output.accept(OVERGROWN_MIRESTONE_BRICKS.get());
+        output.accept(OVERGROWN_MIRESTONE_BRICK_STAIRS.get());
+        output.accept(OVERGROWN_MIRESTONE_BRICK_SLAB.get());
+        output.accept(OVERGROWN_MIRESTONE_BRICK_WALL.get());
         output.accept(CHISELED_MIRESTONE.get());
 
         output.accept(KURODITE.get());
@@ -152,9 +162,15 @@ public class EnderscapeCreativeModeTab {
 
         output.accept(ALLURING_MAGNIA.get());
         output.accept(ETCHED_ALLURING_MAGNIA.get());
+        output.accept(ETCHED_ALLURING_MAGNIA_STAIRS.get());
+        output.accept(ETCHED_ALLURING_MAGNIA_SLAB.get());
+        output.accept(ETCHED_ALLURING_MAGNIA_WALL.get());
         output.accept(ALLURING_MAGNIA_SPROUT.get());
         output.accept(REPULSIVE_MAGNIA.get());
         output.accept(ETCHED_REPULSIVE_MAGNIA.get());
+        output.accept(ETCHED_REPULSIVE_MAGNIA_STAIRS.get());
+        output.accept(ETCHED_REPULSIVE_MAGNIA_SLAB.get());
+        output.accept(ETCHED_REPULSIVE_MAGNIA_WALL.get());
         output.accept(REPULSIVE_MAGNIA_SPROUT.get());
 
         output.accept(VOID_SHALE.get());

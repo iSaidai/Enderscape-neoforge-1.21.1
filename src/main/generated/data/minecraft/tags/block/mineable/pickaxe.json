@@ -22,6 +22,22 @@
     "enderscape:nebulite_block",
     "enderscape:raw_shadoline_block",
     "enderscape:veiled_end_stone",
-    "enderscape:void_shale"
+    "enderscape:void_shale",
+    "enderscape:cracked_end_stone_bricks",
+    "enderscape:cracked_mirestone_bricks",
+    "enderscape:overgrown_end_stone_bricks",
+    "enderscape:overgrown_end_stone_brick_stairs",
+    "enderscape:overgrown_end_stone_brick_slab",
+    "enderscape:overgrown_end_stone_brick_wall",
+    "enderscape:overgrown_mirestone_bricks",
+    "enderscape:overgrown_mirestone_brick_stairs",
+    "enderscape:overgrown_mirestone_brick_slab",
+    "enderscape:overgrown_mirestone_brick_wall",
+    "enderscape:etched_alluring_magnia_stairs",
+    "enderscape:etched_alluring_magnia_slab",
+    "enderscape:etched_alluring_magnia_wall",
+    "enderscape:etched_repulsive_magnia_stairs",
+    "enderscape:etched_repulsive_magnia_slab",
+    "enderscape:etched_repulsive_magnia_wall"
   ]
 }

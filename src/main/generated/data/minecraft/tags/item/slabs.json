@@ -12,6 +12,10 @@
     "enderscape:polished_kurodite_slab",
     "enderscape:kurodite_brick_slab",
     "enderscape:shadoline_block_slab",
-    "enderscape:cut_shadoline_slab"
+    "enderscape:cut_shadoline_slab",
+    "enderscape:overgrown_end_stone_brick_slab",
+    "enderscape:overgrown_mirestone_brick_slab",
+    "enderscape:etched_alluring_magnia_slab",
+    "enderscape:etched_repulsive_magnia_slab"
   ]
 }

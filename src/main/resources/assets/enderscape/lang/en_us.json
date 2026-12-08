@@ -629,5 +629,21 @@
     "tooltiptweaks.ui.instrument.enderscape_synth_bell": "Synth Bell",
     "trim_material.enderscape.nebulite": "Nebulite Material",
     "trim_material.enderscape.shadoline": "Shadoline Material",
-    "trim_pattern.enderscape.stasis": "Stasis Armor Trim"
+    "trim_pattern.enderscape.stasis": "Stasis Armor Trim",
+  "block.enderscape.cracked_end_stone_bricks": "Cracked End Stone Bricks",
+  "block.enderscape.cracked_mirestone_bricks": "Cracked Mirestone Bricks",
+  "block.enderscape.overgrown_end_stone_bricks": "Overgrown End Stone Bricks",
+  "block.enderscape.overgrown_end_stone_brick_stairs": "Overgrown End Stone Brick Stairs",
+  "block.enderscape.overgrown_end_stone_brick_slab": "Overgrown End Stone Brick Slab",
+  "block.enderscape.overgrown_end_stone_brick_wall": "Overgrown End Stone Brick Wall",
+  "block.enderscape.overgrown_mirestone_bricks": "Overgrown Mirestone Bricks",
+  "block.enderscape.overgrown_mirestone_brick_stairs": "Overgrown Mirestone Brick Stairs",
+  "block.enderscape.overgrown_mirestone_brick_slab": "Overgrown Mirestone Brick Slab",
+  "block.enderscape.overgrown_mirestone_brick_wall": "Overgrown Mirestone Brick Wall",
+  "block.enderscape.etched_alluring_magnia_stairs": "Etched Alluring Magnia Stairs",
+  "block.enderscape.etched_alluring_magnia_slab": "Etched Alluring Magnia Slab",
+  "block.enderscape.etched_alluring_magnia_wall": "Etched Alluring Magnia Wall",
+  "block.enderscape.etched_repulsive_magnia_stairs": "Etched Repulsive Magnia Stairs",
+  "block.enderscape.etched_repulsive_magnia_slab": "Etched Repulsive Magnia Slab",
+  "block.enderscape.etched_repulsive_magnia_wall": "Etched Repulsive Magnia Wall"
 }

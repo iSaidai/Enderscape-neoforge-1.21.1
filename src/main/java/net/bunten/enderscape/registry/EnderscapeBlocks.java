@@ -943,6 +943,24 @@ public class EnderscapeBlocks {
     
     private static final List<FlowerPotBlock> FLOWER_POT_BLOCKS = new ArrayList<>();
     
+    // Ported from 3.0.6
+    public static final Supplier<Block> CRACKED_END_STONE_BRICKS = register(true, "cracked_end_stone_bricks", Block::new, fullCopyOf(Blocks.END_STONE_BRICKS));
+    public static final Supplier<Block> CRACKED_MIRESTONE_BRICKS = register(true, "cracked_mirestone_bricks", Block::new, legacyCopyOf(MIRESTONE_BRICKS));
+    public static final Supplier<Block> OVERGROWN_END_STONE_BRICKS = register(true, "overgrown_end_stone_bricks", Block::new, fullCopyOf(Blocks.END_STONE_BRICKS));
+    public static final Supplier<Block> OVERGROWN_END_STONE_BRICK_STAIRS = registerStair("overgrown_end_stone_brick_stairs", OVERGROWN_END_STONE_BRICKS);
+    public static final Supplier<Block> OVERGROWN_END_STONE_BRICK_SLAB = register(true, "overgrown_end_stone_brick_slab", SlabBlock::new, legacyCopyOf(OVERGROWN_END_STONE_BRICKS));
+    public static final Supplier<Block> OVERGROWN_END_STONE_BRICK_WALL = register(true, "overgrown_end_stone_brick_wall", WallBlock::new, legacyCopyOf(OVERGROWN_END_STONE_BRICKS));
+    public static final Supplier<Block> OVERGROWN_MIRESTONE_BRICKS = register(true, "overgrown_mirestone_bricks", Block::new, legacyCopyOf(MIRESTONE_BRICKS));
+    public static final Supplier<Block> OVERGROWN_MIRESTONE_BRICK_STAIRS = registerStair("overgrown_mirestone_brick_stairs", OVERGROWN_MIRESTONE_BRICKS);
+    public static final Supplier<Block> OVERGROWN_MIRESTONE_BRICK_SLAB = register(true, "overgrown_mirestone_brick_slab", SlabBlock::new, legacyCopyOf(OVERGROWN_MIRESTONE_BRICKS));
+    public static final Supplier<Block> OVERGROWN_MIRESTONE_BRICK_WALL = register(true, "overgrown_mirestone_brick_wall", WallBlock::new, legacyCopyOf(OVERGROWN_MIRESTONE_BRICKS));
+    public static final Supplier<Block> ETCHED_ALLURING_MAGNIA_STAIRS = registerStair("etched_alluring_magnia_stairs", ETCHED_ALLURING_MAGNIA);
+    public static final Supplier<Block> ETCHED_ALLURING_MAGNIA_SLAB = register(true, "etched_alluring_magnia_slab", SlabBlock::new, legacyCopyOf(ETCHED_ALLURING_MAGNIA));
+    public static final Supplier<Block> ETCHED_ALLURING_MAGNIA_WALL = register(true, "etched_alluring_magnia_wall", WallBlock::new, legacyCopyOf(ETCHED_ALLURING_MAGNIA));
+    public static final Supplier<Block> ETCHED_REPULSIVE_MAGNIA_STAIRS = registerStair("etched_repulsive_magnia_stairs", ETCHED_REPULSIVE_MAGNIA);
+    public static final Supplier<Block> ETCHED_REPULSIVE_MAGNIA_SLAB = register(true, "etched_repulsive_magnia_slab", SlabBlock::new, legacyCopyOf(ETCHED_REPULSIVE_MAGNIA));
+    public static final Supplier<Block> ETCHED_REPULSIVE_MAGNIA_WALL = register(true, "etched_repulsive_magnia_wall", WallBlock::new, legacyCopyOf(ETCHED_REPULSIVE_MAGNIA));
+
     private static FlowerPotBlock createFlowerPotBlock(Supplier<FlowerPotBlock> flowerPot, Supplier<? extends Block> content, BlockBehaviour.Properties properties) {
         var block = new FlowerPotBlock(flowerPot, content, properties);
         FLOWER_POT_BLOCKS.add(block);
