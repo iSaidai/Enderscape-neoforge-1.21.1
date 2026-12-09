@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "enderscape:end_stone_rubble_shield"
+        "recipe": "enderscape:rubble_shield_kurodite"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "enderscape:end_stone_rubble_shield"
+      "enderscape:rubble_shield_kurodite"
     ]
   }
 }

@@ -70,10 +70,7 @@ public class EnderscapeCreativeModeTab {
         output.accept(END_CITY_KEY.get());
 
         output.accept(ENDER_PEARL);
-        output.accept(END_STONE_RUBBLE_SHIELD.get());
-        output.accept(VERADITE_RUBBLE_SHIELD.get());
-        output.accept(MIRESTONE_RUBBLE_SHIELD.get());
-        output.accept(KURODITE_RUBBLE_SHIELD.get());
+        net.bunten.enderscape.item.component.RubbleShieldVariant.VARIANTS.forEach(id -> output.accept(rubbleShieldVariant(id)));
         output.accept(RUSTLE_BUCKET.get());
         output.accept(DRIFT_JELLY_BOTTLE.get());
         output.accept(DRIFT_JELLY_BLOCK.get());
@@ -538,7 +535,7 @@ public class EnderscapeCreativeModeTab {
             addAfter(event, MUSIC_DISC_PIGSTEP, MUSIC_DISC_GLARE, MUSIC_DISC_DECAY, MUSIC_DISC_BLISS);
         } else if (event.getTabKey() == CreativeModeTabs.COMBAT) {
             addBefore(event, net.minecraft.world.item.Items.SHIELD, DAGGER);
-            addBefore(event, LEATHER_HELMET, END_STONE_RUBBLE_SHIELD, VERADITE_RUBBLE_SHIELD, MIRESTONE_RUBBLE_SHIELD, KURODITE_RUBBLE_SHIELD);
+            net.bunten.enderscape.item.component.RubbleShieldVariant.VARIANTS.forEach(id -> event.insertBefore(new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.LEATHER_HELMET), rubbleShieldVariant(id), net.minecraft.world.item.CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS));
             addAfter(event, TURTLE_HELMET, DRIFT_LEGGINGS, SHADOLINE_HELMET, SHADOLINE_CHESTPLATE, SHADOLINE_LEGGINGS, SHADOLINE_BOOTS);
         } else if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
             addBefore(event, CARROT, FLANGER_BERRY, MURUBLIGHT_SHELF_ITEM);

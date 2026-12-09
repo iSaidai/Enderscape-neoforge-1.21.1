@@ -96,10 +96,6 @@ public class EnderscapeRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_drift_jelly_bottle", has(EnderscapeItems.DRIFT_JELLY_BOTTLE.get()))
                 .save(output);
 
-        rubbleShield(output, END_STONE, EnderscapeItems.END_STONE_RUBBLE_SHIELD.get());
-        rubbleShield(output, EnderscapeBlocks.VERADITE.get(), EnderscapeItems.VERADITE_RUBBLE_SHIELD.get());
-        rubbleShield(output, EnderscapeBlocks.MIRESTONE.get(), EnderscapeItems.MIRESTONE_RUBBLE_SHIELD.get());
-        rubbleShield(output, EnderscapeBlocks.KURODITE.get(), EnderscapeItems.KURODITE_RUBBLE_SHIELD.get());
 
         shaped(RecipeCategory.TOOLS, EnderscapeItems.MAGNIA_ATTRACTOR.get())
                 .define('A', EnderscapeBlocks.ALLURING_MAGNIA_SPROUT.get())
@@ -496,16 +492,4 @@ public class EnderscapeRecipeProvider extends RecipeProvider {
         return CompletableFuture.allOf(list.toArray(CompletableFuture[]::new));
     }
 
-    private void rubbleShield(RecipeOutput output, ItemLike stone, ItemLike shield) {
-        shaped(RecipeCategory.COMBAT, shield)
-                .define('C', EnderscapeItems.RUBBLE_CHITIN.get())
-                .define('S', EnderscapeItems.SHADOLINE_INGOT.get())
-                .define('#', stone)
-                .pattern("CSC")
-                .pattern("C#C")
-                .pattern(" C ")
-                .unlockedBy("has_rubble_chitin", has(EnderscapeItems.RUBBLE_CHITIN.get()))
-                .group("rubble_shield")
-                .save(output);
-    }
 }

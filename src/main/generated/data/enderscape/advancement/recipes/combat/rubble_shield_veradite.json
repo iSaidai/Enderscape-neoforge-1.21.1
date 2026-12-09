@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "enderscape:veradite_rubble_shield"
+        "recipe": "enderscape:rubble_shield_veradite"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "enderscape:veradite_rubble_shield"
+      "enderscape:rubble_shield_veradite"
     ]
   }
 }

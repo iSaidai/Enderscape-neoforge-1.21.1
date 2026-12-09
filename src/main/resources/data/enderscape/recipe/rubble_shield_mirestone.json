@@ -4,7 +4,7 @@
   "group": "rubble_shield",
   "key": {
     "#": {
-      "item": "minecraft:end_stone"
+      "item": "enderscape:mirestone"
     },
     "C": {
       "item": "enderscape:rubble_chitin"
@@ -19,7 +19,10 @@
     " C "
   ],
   "result": {
+    "components": {
+      "enderscape:rubble_shield/variant": "enderscape:mirestone"
+    },
     "count": 1,
-    "id": "enderscape:end_stone_rubble_shield"
+    "id": "enderscape:rubble_shield"
   }
 }

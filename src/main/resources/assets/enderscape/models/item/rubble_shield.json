@@ -1,0 +1,50 @@
+{
+  "parent": "enderscape:item/end_stone_rubble_shield",
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:blocking": 1
+      },
+      "model": "enderscape:item/end_stone_rubble_shield_using"
+    },
+    {
+      "predicate": {
+        "enderscape:rubble_shield_variant": 0.05
+      },
+      "model": "enderscape:item/mirestone_rubble_shield"
+    },
+    {
+      "predicate": {
+        "enderscape:rubble_shield_variant": 0.05,
+        "minecraft:blocking": 1
+      },
+      "model": "enderscape:item/mirestone_rubble_shield_using"
+    },
+    {
+      "predicate": {
+        "enderscape:rubble_shield_variant": 0.15
+      },
+      "model": "enderscape:item/veradite_rubble_shield"
+    },
+    {
+      "predicate": {
+        "enderscape:rubble_shield_variant": 0.15,
+        "minecraft:blocking": 1
+      },
+      "model": "enderscape:item/veradite_rubble_shield_using"
+    },
+    {
+      "predicate": {
+        "enderscape:rubble_shield_variant": 0.25
+      },
+      "model": "enderscape:item/kurodite_rubble_shield"
+    },
+    {
+      "predicate": {
+        "enderscape:rubble_shield_variant": 0.25,
+        "minecraft:blocking": 1
+      },
+      "model": "enderscape:item/kurodite_rubble_shield_using"
+    }
+  ]
+}

@@ -656,5 +656,6 @@
   "tag.item.enderscape.repairs_shadoline_armor": "Repairs Shadoline Armor",
   "attribute.enderscape.backstab_damage": "Backstab Damage",
   "item.enderscape.dagger": "Dagger",
-  "subtitles.dagger.backstab": "Dagger backstabs"
+  "subtitles.dagger.backstab": "Dagger backstabs",
+  "item.enderscape.rubble_shield": "Rubble Shield"
 }

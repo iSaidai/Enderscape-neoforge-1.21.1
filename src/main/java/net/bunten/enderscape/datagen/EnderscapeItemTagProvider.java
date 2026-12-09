@@ -40,7 +40,7 @@ public class EnderscapeItemTagProvider extends ItemTagsProvider {
         tag(NEBULITE_TOOLS).add(MIRROR.get(), MAGNIA_ATTRACTOR.get());
         tag(REPAIRS_DRIFT_LEGGINGS).add(DRIFT_JELLY_BOTTLE.get());
         tag(REPAIRS_RUBBLE_SHIELDS).add(RUBBLE_CHITIN.get());
-        tag(RUBBLE_SHIELDS).add(END_STONE_RUBBLE_SHIELD.get(), MIRESTONE_RUBBLE_SHIELD.get(), VERADITE_RUBBLE_SHIELD.get(), KURODITE_RUBBLE_SHIELD.get());
+        tag(RUBBLE_SHIELDS).add(RUBBLE_SHIELD.get());
         tag(RUSTLE_FOOD).add(MURUBLIGHT_SHELF_ITEM.get());
 
         tag(CELESTIAL_BRICK_BLOCKS).add(CELESTIAL_BRICKS.get().asItem(), CELESTIAL_BRICK_SLAB.get().asItem(), CELESTIAL_BRICK_STAIRS.get().asItem(), CELESTIAL_BRICK_WALL.get().asItem());
@@ -69,7 +69,7 @@ public class EnderscapeItemTagProvider extends ItemTagsProvider {
         tag(KURODITE_BLOCKS).add(KURODITE_BRICKS.get().asItem(), KURODITE_BRICK_SLAB.get().asItem(), KURODITE_BRICK_STAIRS.get().asItem(), KURODITE_BRICK_WALL.get().asItem());
 
         tag(BEACON_PAYMENT_ITEMS).add(NEBULITE.get());
-        tag(DURABILITY_ENCHANTABLE).add(END_STONE_RUBBLE_SHIELD.get(), MIRESTONE_RUBBLE_SHIELD.get(), VERADITE_RUBBLE_SHIELD.get(), KURODITE_RUBBLE_SHIELD.get());
+        tag(DURABILITY_ENCHANTABLE).add(RUBBLE_SHIELD.get());
         tag(EQUIPPABLE_ENCHANTABLE).add(SHULKER_SHELL);
         tag(ItemTags.FENCE_GATES).add(CELESTIAL_FENCE_GATE.get().asItem(), MURUBLIGHT_FENCE_GATE.get().asItem());
         tag(HANGING_SIGNS).add(VEILED_HANGING_SIGN_ITEM.get(), CELESTIAL_HANGING_SIGN_ITEM.get(), MURUBLIGHT_HANGING_SIGN_ITEM.get());
@@ -102,7 +102,7 @@ public class EnderscapeItemTagProvider extends ItemTagsProvider {
         tag(GEMS).add(NEBULITE.get());
         tag(INGOTS).add(SHADOLINE_INGOT.get());
         tag(MUSIC_DISCS).add(MUSIC_DISC_GLARE.get(), MUSIC_DISC_DECAY.get(), MUSIC_DISC_BLISS.get());
-        tag(TOOLS_SHIELD).add(END_STONE_RUBBLE_SHIELD.get(), VERADITE_RUBBLE_SHIELD.get(), MIRESTONE_RUBBLE_SHIELD.get(), KURODITE_RUBBLE_SHIELD.get());
+        tag(TOOLS_SHIELD).add(RUBBLE_SHIELD.get());
         tag(STORAGE_BLOCKS).add(SHADOLINE_BLOCK.get().asItem(), NEBULITE_BLOCK.get().asItem(), DRIFT_JELLY_BLOCK.get().asItem());
         tag(TOOLS).add(MIRROR.get(), MAGNIA_ATTRACTOR.get());
 

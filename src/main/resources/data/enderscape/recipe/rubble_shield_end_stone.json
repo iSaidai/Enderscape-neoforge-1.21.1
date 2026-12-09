@@ -4,7 +4,7 @@
   "group": "rubble_shield",
   "key": {
     "#": {
-      "item": "enderscape:veradite"
+      "item": "minecraft:end_stone"
     },
     "C": {
       "item": "enderscape:rubble_chitin"
@@ -19,7 +19,10 @@
     " C "
   ],
   "result": {
+    "components": {
+      "enderscape:rubble_shield/variant": "enderscape:end_stone"
+    },
     "count": 1,
-    "id": "enderscape:veradite_rubble_shield"
+    "id": "enderscape:rubble_shield"
   }
 }

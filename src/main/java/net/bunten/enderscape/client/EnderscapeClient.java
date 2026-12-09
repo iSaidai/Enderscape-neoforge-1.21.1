@@ -99,10 +99,8 @@ public class EnderscapeClient {
         modBus.addListener(FMLCommonSetupEvent.class, event -> {
             event.enqueueWork(() -> {
                 ClampedItemPropertyFunction shieldFunction = (stack, level, user, i) -> user != null && user.isUsingItem() && user.getUseItem() == stack ? 1.0F : 0.0F;
-                ItemProperties.register(EnderscapeItems.END_STONE_RUBBLE_SHIELD.get(), ResourceLocation.withDefaultNamespace("blocking"), shieldFunction);
-                ItemProperties.register(EnderscapeItems.MIRESTONE_RUBBLE_SHIELD.get(), ResourceLocation.withDefaultNamespace("blocking"), shieldFunction);
-                ItemProperties.register(EnderscapeItems.VERADITE_RUBBLE_SHIELD.get(), ResourceLocation.withDefaultNamespace("blocking"), shieldFunction);
-                ItemProperties.register(EnderscapeItems.KURODITE_RUBBLE_SHIELD.get(), ResourceLocation.withDefaultNamespace("blocking"), shieldFunction);
+                ItemProperties.register(EnderscapeItems.RUBBLE_SHIELD.get(), ResourceLocation.withDefaultNamespace("blocking"), shieldFunction);
+                ItemProperties.register(EnderscapeItems.RUBBLE_SHIELD.get(), Enderscape.id("rubble_shield_variant"), (stack, level, user, i) -> net.bunten.enderscape.item.component.RubbleShieldVariant.indexOf(stack.get(net.bunten.enderscape.registry.EnderscapeDataComponents.RUBBLE_SHIELD_VARIANT)) / 10.0F);
 
                 ItemProperties.register(EnderscapeItems.MAGNIA_ATTRACTOR.get(), Enderscape.id("enabled"), (stack, level, user, i) -> MagniaAttractorItem.isEnabled(stack) && NebuliteToolItem.fuelExceedsCost(new NebuliteToolContext(stack, level, user)) ? 1 : 0);
             });

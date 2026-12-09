@@ -15,6 +15,7 @@ public class EnderscapeDataComponents {
 
     public static final DataComponentType<DashJump> DASH_JUMP = register("dash_jump", builder -> builder.persistent(DashJump.CODEC).networkSynchronized(DashJump.STREAM_CODEC).cacheEncoding());
 
+    public static final DataComponentType<net.minecraft.resources.ResourceLocation> RUBBLE_SHIELD_VARIANT = register("rubble_shield/variant", builder -> builder.persistent(net.minecraft.resources.ResourceLocation.CODEC).networkSynchronized(net.minecraft.resources.ResourceLocation.STREAM_CODEC));
     public static final DataComponentType<Boolean> ENABLED = register("enabled", builder -> builder.persistent(Codec.BOOL).networkSynchronized(ByteBufCodecs.BOOL));
     public static final DataComponentType<Integer> ENTITIES_PULLED = register("entities_pulled", builder -> builder.persistent(ExtraCodecs.NON_NEGATIVE_INT).networkSynchronized(ByteBufCodecs.VAR_INT));
     public static final DataComponentType<Integer> ENTITIES_PULLED_TO_USE_FUEL = register("entities_pulled_to_use_fuel", builder -> builder.persistent(ExtraCodecs.POSITIVE_INT).networkSynchronized(ByteBufCodecs.VAR_INT));

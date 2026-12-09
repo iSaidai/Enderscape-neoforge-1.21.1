@@ -4,7 +4,7 @@
   "group": "rubble_shield",
   "key": {
     "#": {
-      "item": "enderscape:kurodite"
+      "item": "enderscape:veradite"
     },
     "C": {
       "item": "enderscape:rubble_chitin"
@@ -19,7 +19,10 @@
     " C "
   ],
   "result": {
+    "components": {
+      "enderscape:rubble_shield/variant": "enderscape:veradite"
+    },
     "count": 1,
-    "id": "enderscape:kurodite_rubble_shield"
+    "id": "enderscape:rubble_shield"
   }
 }

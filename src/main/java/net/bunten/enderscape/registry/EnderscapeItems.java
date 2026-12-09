@@ -60,6 +60,7 @@ import net.minecraft.world.level.block.entity.BannerPatterns;
 import net.minecraft.core.HolderSet;
 import net.minecraft.world.item.component.Tool;
 import net.minecraft.world.level.block.Blocks;
+import net.bunten.enderscape.item.component.RubbleShieldVariant;
 import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
 
@@ -163,14 +164,16 @@ public class EnderscapeItems {
     public static final Supplier<Item> SHADOLINE_INGOT = registerItem("shadoline_ingot");
     public static final Supplier<Item> SHADOLINE_NUGGET = registerItem("shadoline_nugget");
 
-    public static final Properties RUBBLE_SHIELD_PROPERTIES = new Properties()
+    public static final Supplier<Item> RUBBLE_SHIELD = registerItem("rubble_shield", RubbleShieldItem::new, new Properties()
             .component(EnderscapeDataComponents.DASH_JUMP, new DashJump(60, 2.35F, 0.35F, 0.7F, EnderscapeItemSounds.RUBBLE_SHIELD_DASH, true))
-            .durability(336);
+            .component(EnderscapeDataComponents.RUBBLE_SHIELD_VARIANT, RubbleShieldVariant.END_STONE)
+            .durability(336));
 
-    public static final Supplier<Item> END_STONE_RUBBLE_SHIELD = registerItem("end_stone_rubble_shield", RubbleShieldItem::new, RUBBLE_SHIELD_PROPERTIES);
-    public static final Supplier<Item> VERADITE_RUBBLE_SHIELD = registerItem("veradite_rubble_shield", RubbleShieldItem::new, RUBBLE_SHIELD_PROPERTIES);
-    public static final Supplier<Item> MIRESTONE_RUBBLE_SHIELD = registerItem("mirestone_rubble_shield", RubbleShieldItem::new, RUBBLE_SHIELD_PROPERTIES);
-    public static final Supplier<Item> KURODITE_RUBBLE_SHIELD = registerItem("kurodite_rubble_shield", RubbleShieldItem::new, RUBBLE_SHIELD_PROPERTIES);
+    public static ItemStack rubbleShieldVariant(ResourceLocation variant) {
+        ItemStack stack = new ItemStack(RUBBLE_SHIELD.get());
+        stack.set(EnderscapeDataComponents.RUBBLE_SHIELD_VARIANT, variant);
+        return stack;
+    }
 
  //   public static final ResourceKey<EquipmentAsset> DRIFT_LEGGINGS_ASSET = ResourceKey.create(ROOT_ID, Enderscape.id("drift_leggings"));
 

@@ -21,7 +21,7 @@ public class ServerItemCooldownsMixin {
 
     @Inject(at = @At("TAIL"), method = "onCooldownEnded")
     private void Enderscape$sendCooldownPacket(Item item, CallbackInfo ci) {
-        if (item == EnderscapeItems.END_STONE_RUBBLE_SHIELD.get()) {
+        if (item == EnderscapeItems.RUBBLE_SHIELD.get()) {
             player.connection.send(new ClientboundRubbleShieldCooldownSoundPayload());
         }
     }
