@@ -7750,6 +7750,31 @@
     ],
     "subtitle": "subtitles.shadoline_armor.equip"
   },
+  "item.dagger.backstab": {
+    "sounds": [
+      {
+        "name": "enderscape:item/dagger/backstab1",
+        "pitch": 1.2,
+        "volume": 0.2
+      },
+      {
+        "name": "enderscape:item/dagger/backstab2",
+        "pitch": 1.2,
+        "volume": 0.2
+      },
+      {
+        "name": "enderscape:item/dagger/backstab3",
+        "pitch": 1.2,
+        "volume": 0.2
+      },
+      {
+        "name": "enderscape:item/dagger/backstab4",
+        "pitch": 1.2,
+        "volume": 0.2
+      }
+    ],
+    "subtitle": "subtitles.dagger.backstab"
+  },
     "item.drift_leggings.equip": {
         "sounds": [
             {

@@ -19,6 +19,7 @@ public class EnderscapeItemSounds {
 
     public static final Supplier<SoundEvent> CRACKED_MIRROR_TRY_LINK = register("cracked_mirror.try_link");
     public static final Supplier<SoundEvent> CRACKED_MIRROR_TRY_TELEPORT = register("cracked_mirror.try_teleport");
+    public static final Supplier<SoundEvent> DAGGER_BACKSTAB = register("dagger.backstab");
     public static final Supplier<SoundEvent> ELYTRA_BREAK = register("elytra.break");
     public static final Supplier<SoundEvent> ELYTRA_GLIDING = register("elytra.gliding");
     public static final Supplier<SoundEvent> ELYTRA_LAND = register("elytra.land");

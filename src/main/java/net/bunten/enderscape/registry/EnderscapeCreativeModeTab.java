@@ -78,6 +78,7 @@ public class EnderscapeCreativeModeTab {
         output.accept(DRIFT_JELLY_BOTTLE.get());
         output.accept(DRIFT_JELLY_BLOCK.get());
         output.accept(DRIFT_LEGGINGS.get());
+        output.accept(DAGGER.get());
         output.accept(SHADOLINE_HELMET.get());
         output.accept(SHADOLINE_CHESTPLATE.get());
         output.accept(SHADOLINE_LEGGINGS.get());
@@ -536,6 +537,7 @@ public class EnderscapeCreativeModeTab {
             addBefore(event, LAVA_BUCKET, RUSTLE_BUCKET);
             addAfter(event, MUSIC_DISC_PIGSTEP, MUSIC_DISC_GLARE, MUSIC_DISC_DECAY, MUSIC_DISC_BLISS);
         } else if (event.getTabKey() == CreativeModeTabs.COMBAT) {
+            addBefore(event, net.minecraft.world.item.Items.SHIELD, DAGGER);
             addBefore(event, LEATHER_HELMET, END_STONE_RUBBLE_SHIELD, VERADITE_RUBBLE_SHIELD, MIRESTONE_RUBBLE_SHIELD, KURODITE_RUBBLE_SHIELD);
             addAfter(event, TURTLE_HELMET, DRIFT_LEGGINGS, SHADOLINE_HELMET, SHADOLINE_CHESTPLATE, SHADOLINE_LEGGINGS, SHADOLINE_BOOTS);
         } else if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {

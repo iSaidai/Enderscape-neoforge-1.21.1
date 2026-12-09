@@ -653,5 +653,8 @@
   "item.enderscape.shadoline_leggings": "Shadoline Leggings",
   "item.enderscape.shadoline_nugget": "Shadoline Nugget",
   "subtitles.shadoline_armor.equip": "Shadoline armor rattles",
-  "tag.item.enderscape.repairs_shadoline_armor": "Repairs Shadoline Armor"
+  "tag.item.enderscape.repairs_shadoline_armor": "Repairs Shadoline Armor",
+  "attribute.enderscape.backstab_damage": "Backstab Damage",
+  "item.enderscape.dagger": "Dagger",
+  "subtitles.dagger.backstab": "Dagger backstabs"
 }
