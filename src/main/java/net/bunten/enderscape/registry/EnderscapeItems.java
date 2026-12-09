@@ -9,6 +9,7 @@ import net.bunten.enderscape.item.HealingItem;
 import net.bunten.enderscape.item.MagniaAttractorItem;
 import net.bunten.enderscape.item.MirrorItem;
 import net.bunten.enderscape.item.NebuliteItem;
+import net.bunten.enderscape.item.DaggerItem;
 import net.bunten.enderscape.item.RubbleShieldItem;
 import net.bunten.enderscape.item.RustleBucketItem;
 import net.bunten.enderscape.item.component.DashJump;
@@ -57,7 +58,6 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BannerPattern;
 import net.minecraft.world.level.block.entity.BannerPatternLayers;
 import net.minecraft.world.level.block.entity.BannerPatterns;
-import net.minecraft.core.HolderSet;
 import net.minecraft.world.item.component.Tool;
 import net.minecraft.world.level.block.Blocks;
 import net.bunten.enderscape.item.component.RubbleShieldVariant;
@@ -184,15 +184,14 @@ public class EnderscapeItems {
     public static final Supplier<Item> SHADOLINE_LEGGINGS = registerItem("shadoline_leggings", properties -> new ShadolineArmorItem(ArmorItem.Type.LEGGINGS, properties), shadolineArmorProperties(ArmorItem.Type.LEGGINGS, EquipmentSlotGroup.LEGS, 5, 0.2));
     public static final Supplier<Item> SHADOLINE_BOOTS = registerItem("shadoline_boots", properties -> new ShadolineArmorItem(ArmorItem.Type.BOOTS, properties), shadolineArmorProperties(ArmorItem.Type.BOOTS, EquipmentSlotGroup.FEET, 2, 0.15));
 
-    public static final Supplier<Item> DAGGER = registerItem("dagger", Item::new, new Properties()
+    public static final Supplier<Item> DAGGER = registerItem("dagger", DaggerItem::new, new Properties()
             .stacksTo(1)
             .attributes(ItemAttributeModifiers.builder()
                     .add(Attributes.ATTACK_DAMAGE, new AttributeModifier(Item.BASE_ATTACK_DAMAGE_ID, 3.0, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                     .add(EnderscapeAttributes.BACKSTAB_DAMAGE, new AttributeModifier(Enderscape.id("base_backstab_damage"), 3.0, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                     .add(Attributes.ATTACK_SPEED, new AttributeModifier(Item.BASE_ATTACK_SPEED_ID, -1.5, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                     .build())
-            .component(DataComponents.TOOL, new Tool(List.of(Tool.Rule.minesAndDrops(HolderSet.direct(Blocks.COBWEB.builtInRegistryHolder()), 7.5F)), 1.0F, 2))
-            .enchantable(15));
+            .component(DataComponents.TOOL, new Tool(List.of(Tool.Rule.minesAndDrops(List.of(Blocks.COBWEB), 7.5F)), 1.0F, 2)));
 
     public static final Supplier<Item> MAGNIA_ATTRACTOR = registerItem("magnia_attractor", MagniaAttractorItem::new, new Properties()
             .component(EnderscapeDataComponents.ENABLED, true)
