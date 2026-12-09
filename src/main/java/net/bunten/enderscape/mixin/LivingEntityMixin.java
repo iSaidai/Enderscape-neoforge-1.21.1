@@ -1,5 +1,7 @@
 package net.bunten.enderscape.mixin;
 
+import net.bunten.enderscape.registry.EnderscapeAttributes;
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.bunten.enderscape.EnderscapeConfig;
 import net.bunten.enderscape.entity.DashJumpUser;
@@ -267,5 +269,10 @@ public abstract class LivingEntityMixin extends Entity implements MagniaMoveable
         if (mob.hasEffect(MobEffects.LEVITATION)) return true;
         if (mob instanceof Player player && player.getAbilities().flying) return true;
         return false;
+    }
+
+    @ModifyReturnValue(method = "getVisibilityPercent", at = @At("RETURN"))
+    private double Enderscape$applyStealthToVisibility(double original) {
+        return original * EnderscapeAttributes.getStealthMultiplier(mob);
     }
 }

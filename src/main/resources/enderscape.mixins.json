@@ -22,6 +22,7 @@
     "EntityMixin",
     "ExperienceOrbMixin",
     "FungusBlockMixin",
+    "GameEventDispatcherMixin",
     "ItemEntityMixin",
     "ItemsMixin",
     "LivingEntityMixin",

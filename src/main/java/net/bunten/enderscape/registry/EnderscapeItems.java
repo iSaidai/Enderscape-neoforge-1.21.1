@@ -4,6 +4,7 @@ import net.bunten.enderscape.Enderscape;
 import net.bunten.enderscape.item.CrackedMirrorItem;
 import net.bunten.enderscape.item.DriftJellyBottleItem;
 import net.bunten.enderscape.item.DriftLeggingsItem;
+import net.bunten.enderscape.item.ShadolineArmorItem;
 import net.bunten.enderscape.item.HealingItem;
 import net.bunten.enderscape.item.MagniaAttractorItem;
 import net.bunten.enderscape.item.MirrorItem;
@@ -93,6 +94,32 @@ public class EnderscapeItems {
             () -> Ingredient.of(EnderscapeItemTags.REPAIRS_DRIFT_LEGGINGS)
     );
 
+    public static final Holder<ArmorMaterial> SHADOLINE_ARMOR_MATERIAL = registerArmorMaterial(
+            Enderscape.id("shadoline"),
+            Util.make(new EnumMap(ArmorItem.Type.class), enumMap -> {
+                enumMap.put(ArmorItem.Type.BOOTS, 2);
+                enumMap.put(ArmorItem.Type.LEGGINGS, 5);
+                enumMap.put(ArmorItem.Type.CHESTPLATE, 6);
+                enumMap.put(ArmorItem.Type.HELMET, 2);
+                enumMap.put(ArmorItem.Type.BODY, 6);
+            }),
+            15,
+            EnderscapeItemSounds.SHADOLINE_ARMOR_EQUIP,
+            0.0F,
+            0.0F,
+            () -> Ingredient.of(EnderscapeItemTags.REPAIRS_SHADOLINE_ARMOR)
+    );
+
+    private static Item.Properties shadolineArmorProperties(ArmorItem.Type type, EquipmentSlotGroup group, int defense, double stealth) {
+        String name = type.getName();
+        return new Item.Properties()
+                .durability(type.getDurability(25))
+                .attributes(ItemAttributeModifiers.builder()
+                        .add(Attributes.ARMOR, new AttributeModifier(Enderscape.id("shadoline_armor_" + name), defense, AttributeModifier.Operation.ADD_VALUE), group)
+                        .add(EnderscapeAttributes.STEALTH, new AttributeModifier(Enderscape.id("shadoline_stealth_" + name), stealth, AttributeModifier.Operation.ADD_MULTIPLIED_BASE), group)
+                        .build());
+    }
+
     private static Holder<ArmorMaterial> registerArmorMaterial(ResourceLocation location, EnumMap<ArmorItem.Type, Integer> enumMap, int i, Holder<SoundEvent> holder, float f, float g, Supplier<Ingredient> supplier) {
         List<ArmorMaterial.Layer> list = List.of(new ArmorMaterial.Layer(location));
         return RegistryHelper.registerForHolder(BuiltInRegistries.ARMOR_MATERIAL, location, () -> new ArmorMaterial(enumMap, i, holder, supplier, list, f, g));
@@ -131,6 +158,7 @@ public class EnderscapeItems {
     public static final Supplier<Item> NEBULITE_SHARDS = registerItem("nebulite_shards");
     public static final Supplier<Item> RAW_SHADOLINE = registerItem("raw_shadoline");
     public static final Supplier<Item> SHADOLINE_INGOT = registerItem("shadoline_ingot");
+    public static final Supplier<Item> SHADOLINE_NUGGET = registerItem("shadoline_nugget");
 
     public static final Properties RUBBLE_SHIELD_PROPERTIES = new Properties()
             .component(EnderscapeDataComponents.DASH_JUMP, new DashJump(60, 2.35F, 0.35F, 0.7F, EnderscapeItemSounds.RUBBLE_SHIELD_DASH, true))
@@ -144,6 +172,11 @@ public class EnderscapeItems {
  //   public static final ResourceKey<EquipmentAsset> DRIFT_LEGGINGS_ASSET = ResourceKey.create(ROOT_ID, Enderscape.id("drift_leggings"));
 
     public static final Supplier<Item> DRIFT_LEGGINGS = registerItem("drift_leggings", DriftLeggingsItem::new, new Properties().attributes(DRIFT_LEGGINGS_ATTRIBUTES).durability(495));
+
+    public static final Supplier<Item> SHADOLINE_HELMET = registerItem("shadoline_helmet", properties -> new ShadolineArmorItem(ArmorItem.Type.HELMET, properties), shadolineArmorProperties(ArmorItem.Type.HELMET, EquipmentSlotGroup.HEAD, 2, 0.15));
+    public static final Supplier<Item> SHADOLINE_CHESTPLATE = registerItem("shadoline_chestplate", properties -> new ShadolineArmorItem(ArmorItem.Type.CHESTPLATE, properties), shadolineArmorProperties(ArmorItem.Type.CHESTPLATE, EquipmentSlotGroup.CHEST, 6, 0.2));
+    public static final Supplier<Item> SHADOLINE_LEGGINGS = registerItem("shadoline_leggings", properties -> new ShadolineArmorItem(ArmorItem.Type.LEGGINGS, properties), shadolineArmorProperties(ArmorItem.Type.LEGGINGS, EquipmentSlotGroup.LEGS, 5, 0.2));
+    public static final Supplier<Item> SHADOLINE_BOOTS = registerItem("shadoline_boots", properties -> new ShadolineArmorItem(ArmorItem.Type.BOOTS, properties), shadolineArmorProperties(ArmorItem.Type.BOOTS, EquipmentSlotGroup.FEET, 2, 0.15));
 
     public static final Supplier<Item> MAGNIA_ATTRACTOR = registerItem("magnia_attractor", MagniaAttractorItem::new, new Properties()
             .component(EnderscapeDataComponents.ENABLED, true)

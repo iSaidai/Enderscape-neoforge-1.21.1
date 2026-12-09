@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "enderscape:shadoline_ingot",
+  "key": {
+    "#": {
+      "item": "enderscape:shadoline_nugget"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "enderscape:shadoline_ingot"
+  }
+}

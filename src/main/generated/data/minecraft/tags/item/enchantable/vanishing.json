@@ -1,6 +1,10 @@
 {
   "values": [
     "enderscape:mirror",
-    "minecraft:shulker_shell"
+    "minecraft:shulker_shell",
+    "enderscape:shadoline_helmet",
+    "enderscape:shadoline_chestplate",
+    "enderscape:shadoline_leggings",
+    "enderscape:shadoline_boots"
   ]
 }

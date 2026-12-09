@@ -14,6 +14,7 @@ public class EnderscapeItemSounds {
     public static final Holder<SoundEvent> ELYTRA_EQUIP = registerHolder("elytra.equip");
     public static final Holder<SoundEvent> RUBBLE_SHIELD_COOLDOWN_OVER = registerHolder("rubble_shield.cooldown_over");
     public static final Holder<SoundEvent> RUBBLE_SHIELD_DASH = registerHolder("rubble_shield.dash");
+    public static final Holder<SoundEvent> SHADOLINE_ARMOR_EQUIP = registerHolder("shadoline_armor.equip");
     public static final Holder<SoundEvent> SHULKER_SHELL_EQUIP = registerHolder("shulker_shell.equip");
 
     public static final Supplier<SoundEvent> CRACKED_MIRROR_TRY_LINK = register("cracked_mirror.try_link");

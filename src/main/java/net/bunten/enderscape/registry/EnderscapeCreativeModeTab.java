@@ -78,6 +78,10 @@ public class EnderscapeCreativeModeTab {
         output.accept(DRIFT_JELLY_BOTTLE.get());
         output.accept(DRIFT_JELLY_BLOCK.get());
         output.accept(DRIFT_LEGGINGS.get());
+        output.accept(SHADOLINE_HELMET.get());
+        output.accept(SHADOLINE_CHESTPLATE.get());
+        output.accept(SHADOLINE_LEGGINGS.get());
+        output.accept(SHADOLINE_BOOTS.get());
         output.accept(MAGNIA_ATTRACTOR.get());
         output.accept(MIRROR.get());
         output.accept(ELYTRA);
@@ -180,6 +184,7 @@ public class EnderscapeCreativeModeTab {
         output.accept(RAW_SHADOLINE.get());
         output.accept(RAW_SHADOLINE_BLOCK.get());
         output.accept(SHADOLINE_INGOT.get());
+        output.accept(SHADOLINE_NUGGET.get());
         output.accept(SHADOLINE_BLOCK.get());
         output.accept(SHADOLINE_BLOCK_STAIRS.get());
         output.accept(SHADOLINE_BLOCK_SLAB.get());
@@ -532,7 +537,7 @@ public class EnderscapeCreativeModeTab {
             addAfter(event, MUSIC_DISC_PIGSTEP, MUSIC_DISC_GLARE, MUSIC_DISC_DECAY, MUSIC_DISC_BLISS);
         } else if (event.getTabKey() == CreativeModeTabs.COMBAT) {
             addBefore(event, LEATHER_HELMET, END_STONE_RUBBLE_SHIELD, VERADITE_RUBBLE_SHIELD, MIRESTONE_RUBBLE_SHIELD, KURODITE_RUBBLE_SHIELD);
-            addAfter(event, TURTLE_HELMET, DRIFT_LEGGINGS);
+            addAfter(event, TURTLE_HELMET, DRIFT_LEGGINGS, SHADOLINE_HELMET, SHADOLINE_CHESTPLATE, SHADOLINE_LEGGINGS, SHADOLINE_BOOTS);
         } else if (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
             addBefore(event, CARROT, FLANGER_BERRY, MURUBLIGHT_SHELF_ITEM);
             addBefore(event, PUMPKIN_PIE, CHORUS_CAKE_ROLL_ITEM);
@@ -541,7 +546,7 @@ public class EnderscapeCreativeModeTab {
             addBefore(event, SHULKER_SHELL, RUBBLE_CHITIN);
             addBefore(event, ECHO_SHARD, DRIFT_JELLY_BOTTLE);
             addBefore(event, EMERALD, RAW_SHADOLINE);
-            addBefore(event, STICK, NEBULITE, SHADOLINE_INGOT);
+            addBefore(event, STICK, NEBULITE, SHADOLINE_INGOT, SHADOLINE_NUGGET);
             addBefore(event, QUARTZ, NEBULITE_SHARDS);
             addAfter(event, SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE, STASIS_ARMOR_TRIM_SMITHING_TEMPLATE);
             addAfter(event, OMINOUS_TRIAL_KEY, END_CITY_KEY);

@@ -9,6 +9,8 @@ import net.minecraft.world.entity.monster.Silverfish;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
+import net.bunten.enderscape.registry.EnderscapeAttributes;
 
 @Mixin(Entity.class)
 public class EntityMixin {
@@ -31,5 +33,20 @@ public class EntityMixin {
         }
 
         return original;
+    }
+
+    @ModifyArg(method = "playCombinationStepSounds", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;playSound(Lnet/minecraft/sounds/SoundEvent;FF)V"), index = 1)
+    private float Enderscape$playCombinationStepSoundsVolume(float original) {
+        return Math.max(0, original * (float) EnderscapeAttributes.getStealthMultiplier((Entity) (Object) this));
+    }
+
+    @ModifyArg(method = "playStepSound", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;playSound(Lnet/minecraft/sounds/SoundEvent;FF)V"), index = 1)
+    private float Enderscape$playStepSoundVolume(float original) {
+        return Math.max(0, original * (float) EnderscapeAttributes.getStealthMultiplier((Entity) (Object) this));
+    }
+
+    @ModifyArg(method = "playMuffledStepSound", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;playSound(Lnet/minecraft/sounds/SoundEvent;FF)V"), index = 1)
+    private float Enderscape$playMuffledStepSoundVolume(float original) {
+        return Math.max(0, original * (float) EnderscapeAttributes.getStealthMultiplier((Entity) (Object) this));
     }
 }

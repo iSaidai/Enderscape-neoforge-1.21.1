@@ -7685,6 +7685,71 @@
             }
         ]
     },
+  "item.shadoline_armor.equip": {
+    "sounds": [
+      {
+        "name": "enderscape:item/shadoline_armor/equip1",
+        "pitch": 0.95,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip1",
+        "pitch": 1.05,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip2",
+        "pitch": 0.95,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip2",
+        "pitch": 1.05,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip3",
+        "pitch": 0.95,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip3",
+        "pitch": 1.05,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip4",
+        "pitch": 0.95,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip4",
+        "pitch": 1.05,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip5",
+        "pitch": 0.95,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip5",
+        "pitch": 1.05,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip6",
+        "pitch": 0.95,
+        "volume": 0.9
+      },
+      {
+        "name": "enderscape:item/shadoline_armor/equip6",
+        "pitch": 1.05,
+        "volume": 0.9
+      }
+    ],
+    "subtitle": "subtitles.shadoline_armor.equip"
+  },
     "item.drift_leggings.equip": {
         "sounds": [
             {
